@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/label_url"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="URL"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="32dp"/>
+
+    <EditText
+        android:id="@+id/edit_url"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="8dp"
+        android:background="@null"
+        android:hint="Nhập URL"
+        android:inputType="textUri"
+        android:padding="8dp"/>
+
+    <View
+        android:id="@+id/divider"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E0E0E0"
+        android:layout_marginHorizontal="16dp"/>
+
+    <com.google.android.material.chip.ChipGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="16dp">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chip_www"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/AppChip"
+            android:text="www."/>
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chip_com"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/AppChip"
+            android:text=".com"/>
+
+    </com.google.android.material.chip.ChipGroup>
+
+</LinearLayout>

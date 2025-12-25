@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "484787238796",
+    "project_id": "fastscanqrcode",
+    "storage_bucket": "fastscanqrcode.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:484787238796:android:a0a457925e6db4101b88a9",
+        "android_client_info": {
+          "package_name": "com.fastscan.qrcode"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7OX0h9mDh_-vppDkdaZsaTyaaXglYGgs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

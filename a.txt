@@ -1,0 +1,26 @@
+ 
+    NOTE
+    FACEBOOK : chia ra 2 cách nhập, dùng swtich: 
+          + nhập id fb rồi tự biến đổi thành fb://profile/id
+          +  nhập url. check url hợp lệ, nếu không coi đó là nhập id chuyển thành  fb://profile/id 
+            (ví dụ url hợp lệ facebook.com/ngocnk99)
+    WHATSAPP
+    INSTAGRAM: tương tư fb, chia ra nhập tên đăng nhập hoặc url.
+              instagram://user?username=ngocnk99                 
+    VIBER
+    TWITTER :  tương tư fb, chia ra nhập tên đăng nhập hoặc url.
+              instagram://user?username=ngocnk99    
+    SPOTIFY
+    WEB
+    YOUTUBE: chia 3 loại: url, id kênh,id video
+     https://www.youtube.com/watch?v=youtube (url)
+	https://www.youtube.com/watch?v=123445 (id video)
+	 https://www.youtube.com/channel/1234456666 (id kênh)
+    PAYPAL: chia 2 loại, liên kết Me, hoặc tên người dùng Me
+    WIFI: gồm nhập tên mạng, loại bảo mật thì có 3 loại.
+         yêu cầu bảo mật thì sẽ hiện nút nhập mật khẩu ,nếu không có thì không hiện 
+    
+    CARD: sẽ có thêm các trường so với contact (địa chỉ ,chú thích, tổ chức, sinh nhật)
+    PHONE
+    SMS
+    CALENDAR

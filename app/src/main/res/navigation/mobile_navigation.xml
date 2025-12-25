@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.fastscan.qrcode.ui.home.HomeFragment"
+        tools:layout="@layout/fragment_home" >
+
+        <action
+            android:id="@+id/action_home_to_qr_result"
+            app:destination="@id/navigation_qr_result"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/navigation_dashboard"
+        android:name="com.fastscan.qrcode.ui.dashboard.DashboardFragment"
+        android:label="@string/title_dashboard"
+        tools:layout="@layout/fragment_dashboard" >
+        
+        <action
+            android:id="@+id/action_dashboard_to_create_qr"
+            app:destination="@id/navigation_create_qr"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+    </fragment>
+
+
+    
+    <fragment
+        android:id="@+id/navigation_create_qr"
+        android:name="com.fastscan.qrcode.ui.qr.CreateQRFragment"
+        tools:layout="@layout/fragment_create_qr">
+        <argument
+            android:name="type"
+            app:argType="com.fastscan.qrcode.qrcode.CustomType" />
+            
+        <action
+            android:id="@+id/action_create_qr_to_result"
+            app:destination="@id/navigation_qr_create_result"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_notifications"
+        android:name="com.fastscan.qrcode.ui.notifications.NotificationsFragment"
+        android:label="@string/title_history"
+        tools:layout="@layout/fragment_notifications">
+
+        <action
+            android:id="@+id/action_notifications_to_qr_result"
+            app:destination="@id/navigation_qr_result"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+
+        <action
+            android:id="@+id/action_notifications_to_qr_create_result"
+            app:destination="@id/navigation_qr_create_result"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_setting"
+        android:name="com.fastscan.qrcode.ui.setting.SettingFragment"
+        tools:layout="@layout/fragment_setting" />    
+
+
+
+    <fragment
+        android:id="@+id/navigation_qr_result"
+        android:name="com.fastscan.qrcode.ui.qr.QrResultFragment"
+        tools:layout="@layout/fragment_qr_result">
+        <argument
+            android:name="qrCode"
+            app:argType="com.fastscan.qrcode.qrcode.QRCode" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_qr_create_result"
+        android:name="com.fastscan.qrcode.ui.qr.QRCreateResultFragment"
+        tools:layout="@layout/fragment_qr_create_result">
+        <argument
+            android:name="qrCode"
+            app:argType="com.fastscan.qrcode.qrcode.QRCode" />
+    </fragment>
+
+  
+</navigation>

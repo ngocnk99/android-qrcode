@@ -1,0 +1,176 @@
+<resources>
+    <string name="app_name">QRcode</string>
+      
+    <string name="title_menu_home">Home-ja</string>
+    <string name="title_menu_dashboard">Create-ja</string>
+    <string name="title_menu_notifications">Notifications-ja</string>
+    <string name="title_menu_setting">Setting</string>
+    
+    <string name="title_home">Home-ja</string>
+    <string name="title_dashboard">QR Code Generator ja</string>
+    <string name="title_notifications">Notifications ja</string>
+    <string name="title_setting">Setting ja</string>
+
+    <string name="cancel">Cancel</string>
+    <string name="settings">Settings</string>        
+     <!-- Permissions -->
+    <string name="camera_permission">Camera Permission</string>
+    <string name="camera_permission_des">Camera permission is required for scanning QR codes</string>
+    
+    <string name="notification_permission">Notification Permission</string>
+    <string name="notification_permission_des">Notification permission is required for receiving important updates</string>
+    <string name="enable_permission_setting">Please enable it in app settings</string>
+
+
+    <string name="gallery_title">Gallery</string>
+    <string name="flash_title">Flashlight</string>
+    <string name="manual_title">Manual</string>
+    <string name="gallery_button">Gallery Button</string>
+    <string name="flash_button">Flash Button</string>
+    <string name="manual_button">Manual Button</string>
+    <string name="zoom_guide_text">Pinch the screen with two fingers to zoom in or out</string>
+
+    <string name="permission_title">Permission Request</string>
+    <string name="permission_description">Allow QR code  scanner\naccess to the camera</string>
+    <string name="permission_steps">1. Open settings\n2. Tap allow\n3. Enable Camera</string>
+    <string name="open_settings_button">Open settings</string>
+
+    <string name="feedback">Feedback or suggestions</string>
+    <string name="copy">Copy</string>
+    <string name="barcode">Barcode</string>
+    <string name="search_browser">Search online</string>
+    
+    <string name="qr_not_found">No QR code found in the image</string>
+    <string name="scan_error">Error while scanning the image</string>
+    <string name="read_error">Error while reading the image</string>
+
+    <string name="BAR_CODE">Barcode</string>
+    <string name="NOTE">Note</string>
+    <string name="FACEBOOK">Facebook</string>
+    <string name="WHATSAPP">WhatsApp</string>
+    <string name="INSTAGRAM">Instagram</string>
+    <string name="VIBER">Viber</string>
+    <string name="TWITTER">Twitter</string>
+    <string name="SPOTIFY">Spotify</string>
+    <string name="WEB">Website</string>
+    <string name="YOUTUBE">YouTube</string>
+    <string name="PAYPAL">PayPal</string>
+    <string name="WIFI">Wi-Fi</string>
+    <string name="CONTACT">Contact</string>
+    <string name="CARD">Card</string>
+    <string name="PHONE">Phone</string>
+    <string name="SMS">Message</string>
+    <string name="CALENDAR">Calendar</string>
+    <string name="OTHER">Other</string>
+
+    <string name="share_title">Share</string>
+
+    <!-- Contact/Card fields -->
+    <string name="organization">Organization</string>
+    <string name="phone">Phone</string>
+
+    <string name="birthday">Birthday</string>
+    <string name="note">Note</string>
+
+    <!-- WiFi fields -->
+    <string name="wifi_name">WiFi Name</string>
+    <string name="wifi_password">Password</string>
+    <string name="wifi_encryption">Encryption</string>
+
+    <!-- SMS fields -->
+    <string name="sms_number">Phone</string>
+
+    <!-- Calendar fields -->
+    <string name="calendar_summary">Title</string>
+    <string name="calendar_description">Description</string>
+    <string name="calendar_location">Location</string>
+    <string name="calendar_start">Start</string>
+    <string name="calendar_end">End</string>
+
+
+    <string name="create_qr">Tạo mã QR</string>
+    <string name="create_button">Tạo</string>
+    <string name="save">Lưu</string>
+    <string name="share">Chia sẻ</string>
+
+          <string name="create_contact">Tạo liên hệ</string>
+    <string name="create_wifi">Tạo WiFi</string>
+    <string name="create_sms">Tạo SMS</string>
+    <string name="create_calendar">Tạo lịch</string>
+    <string name="create_qr_code">Tạo mã QR</string>
+      <string name="invalid_input">Vui lòng nhập thông tin hợp lệ</string>
+    <string name="qr_saved">Đã lưu mã QR</string>
+    <string name="save_failed">Lưu mã QR thất bại</string>
+    <string name="share_qr">Chia sẻ mã QR</string>
+    <string name="share_failed">Chia sẻ thất bại</string>
+
+      <!-- Common -->
+    <string name="hint_url">Nhập URL</string>
+    <string name="hint_username">Tên người dùng</string>
+    <string name="hint_note">Ghi chú</string>
+    <string name="input_method">Cách nhập</string>
+    <string name="validate_url">URL không hợp lệ</string>
+
+    <!-- Note -->
+    <string name="hint_note_content">Nội dung ghi chú</string>
+
+    <!-- Social Media -->
+    <string name="input_by_username">Nhập tên người dùng</string>
+    <string name="input_by_url">Nhập URL</string>
+    <string name="hint_facebook_id">ID Facebook</string>
+    <string name="hint_facebook_url">URL Facebook (facebook.com/username)</string>
+    <string name="hint_instagram_username">Tên người dùng Instagram</string>
+    <string name="hint_instagram_url">URL Instagram</string>
+    <string name="hint_twitter_username">Tên người dùng Twitter</string>
+    <string name="hint_twitter_url">URL Twitter</string>
+    <string name="hint_spotify_search">Tìm kiếm (nghệ sĩ/bài hát)</string>
+
+    <!-- Web -->
+    <string name="hint_web_url">Nhập địa chỉ website</string>
+
+    <!-- YouTube -->
+    <string name="youtube_url">URL Video</string>
+    <string name="youtube_video_id">ID Video</string>
+    <string name="youtube_channel_id">ID Kênh</string>
+    <string name="youtube_input_type">Loại nhập</string>
+
+    <!-- PayPal -->
+    <string name="paypal_me_link">Liên kết PayPal.me</string>
+    <string name="paypal_username">Tên người dùng PayPal</string>
+    <string name="paypal_input_type">Kiểu liên kết</string>
+
+    <!-- WiFi -->
+    <string name="wifi_security">Bảo mật</string>
+    <string name="wifi_none">Không</string>
+    <string name="wifi_wep">WEP</string>
+    <string name="wifi_wpa">WPA/WPA2</string>
+
+    <!-- Contact & Card -->
+        <string name="name">Tên</string>
+
+    <string name="email">Email</string>
+    <string name="address">Địa chỉ</string>
+
+    <!-- SMS -->
+    <string name="sms_recipient">Số điện thoại người nhận</string>
+    <string name="sms_message">Nội dung tin nhắn</string>
+
+    <!-- Calendar -->
+    <string name="calendar_title">Tiêu đề sự kiện</string>
+
+
+    <!-- Validation Messages -->
+    <string name="required_field">Trường này không được để trống</string>
+    <string name="invalid_email">Email không hợp lệ</string>
+    <string name="invalid_phone">Số điện thoại không hợp lệ</string>
+    <string name="invalid_url">URL không hợp lệ</string>
+    <string name="invalid_date">Ngày không hợp lệ</string>
+
+
+
+      <string name="title_history">Lịch sử</string>
+
+      <string name="tab_created">Đã tạo</string>
+    <string name="tab_scanned">Đã quét</string>
+    <string name="no_history">Chưa có lịch sử</string>
+</resources>
